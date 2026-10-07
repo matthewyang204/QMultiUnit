@@ -1,6 +1,28 @@
 cmake_minimum_required(VERSION 3.19)
 project(QMultiUnit VERSION 1.0.0 LANGUAGES CXX)
 
+if(WIN32)
+    execute_process(
+        COMMAND nmake refresh-translations
+        WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+    )
+
+    # qt_add_translations(
+    #     TARGETS QMultiUnit
+    #     TS_FILES QMultiUnit_en_US.ts
+    # )
+else()
+    execute_process(
+        COMMAND make refresh-translations
+        WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+    )
+
+    # qt_add_translations(
+    #     TARGETS QMultiUnit
+    #     TS_FILES QMultiUnit_en_US.ts
+    # )
+endif()
+
 option(USE_QT5 "Build with Qt 5" OFF)
 
 if(USE_QT5)
@@ -134,16 +156,6 @@ if(ANDROID)
             "${CMAKE_CURRENT_SOURCE_DIR}/android"
     )
 endif()
-
-execute_process(
-    COMMAND make refresh-translations
-    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-)
-
-# qt_add_translations(
-#     TARGETS QMultiUnit
-#     TS_FILES QMultiUnit_en_US.ts
-# )
 
 target_link_libraries(QMultiUnit
     PRIVATE
