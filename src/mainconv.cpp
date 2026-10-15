@@ -2,9 +2,14 @@
 
 #include <stdexcept>
 
+#ifndef STANDARD_GRAVITY
+#define STANDARD_GRAVITY 9.80665
+#endif
+constexpr double StandardGravity = STANDARD_GRAVITY;
+
 ConversionDicts::ConversionDicts() {
     for (auto it = MassRatios.begin(); it != MassRatios.end(); ++it){
-        WeightRatios["Earth " + it.key()] = it.value();
+        WeightRatios["Earth " + it.key()] = it.value() * StandardGravity;
     }
 }
 
