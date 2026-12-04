@@ -5,6 +5,11 @@
 #include <QMap>
 #include <QtMath>
 
+#ifndef STANDARD_GRAVITY
+#define STANDARD_GRAVITY 9.80665
+#endif
+constexpr double StandardGravity = STANDARD_GRAVITY;
+
 class ConversionDicts {
 public:
     ConversionDicts();
