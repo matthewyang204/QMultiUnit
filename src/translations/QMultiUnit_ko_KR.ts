@@ -2,6 +2,46 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ko_KR">
 <context>
+    <name>GravitySetterDialog</name>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="26"/>
+        <source>Dialog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="54"/>
+        <source>Enter your altitude above sea level on Earth here:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="67"/>
+        <source>Or manually set your gravity:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="80"/>
+        <source>Kilometers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="93"/>
+        <location filename="../gravitysetterdialog.ui" line="139"/>
+        <location filename="../gravitysetterdialog.ui" line="175"/>
+        <source>Set Gravity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="126"/>
+        <source>m/s^2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.ui" line="152"/>
+        <source>Some gravity presets:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.cpp" line="34"/>
