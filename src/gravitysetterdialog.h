@@ -17,6 +17,9 @@ public:
 
 private:
     Ui::GravitySetterDialog *ui;
+
+protected:
+    void closeEvent(QCloseEvent *event) override;
 };
 
 #endif // GRAVITYSETTERDIALOG_H
