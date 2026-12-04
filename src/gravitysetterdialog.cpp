@@ -10,6 +10,13 @@ GravitySetterDialog::GravitySetterDialog(QWidget *parent)
     ui->setupUi(this);
     setWindowFlag(Qt::WindowCloseButtonHint, false); // Disable the close button
 
+    ui->presetComboBox->clear();
+    for (const auto &preset : Presets) {
+        ui->presetComboBox->addItem(preset.first);
+    }
+    if (ui->presetComboBox->count() > 0) {
+        ui->presetComboBox->setCurrentIndex(0);
+    }
 
 }
 

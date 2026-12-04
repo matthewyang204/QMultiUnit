@@ -2,6 +2,10 @@
 #define GRAVITYSETTERDIALOG_H
 
 #include <QDialog>
+#include <QMap>
+#include <QList>
+#include <QPair>
+#include <QString>
 
 namespace Ui {
 class GravitySetterDialog;
@@ -14,6 +18,23 @@ class GravitySetterDialog : public QDialog
 public:
     explicit GravitySetterDialog(QWidget *parent = nullptr);
     ~GravitySetterDialog();
+
+    QList<QPair<QString, double>> Presets = {
+        {"Earth", 9.80665},
+        {"Mariana Trench", 9.8541},
+        {"Mount Everest", 9.784},
+        {"Earth's Moon", 1.625},
+        {"Mercury", 3.7},
+        {"Venus", 8.87},
+        {"Mars", 3.721},
+        {"Jupiter", 24.79},
+        {"Saturn", 10.44},
+        {"Uranus", 9.01},
+        {"Neptune", 11.27},
+        {"Pluto", 0.616},
+        {"Ceres", 0.284},
+        {"The Sun", 274.21}
+    };
 
 private:
     Ui::GravitySetterDialog *ui;
