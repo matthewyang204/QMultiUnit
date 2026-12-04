@@ -2,6 +2,7 @@
 #include "ui_GravitySetterDialog.h"
 
 #include <QCloseEvent>
+#include <QString>
 
 GravitySetterDialog::GravitySetterDialog(QWidget *parent)
     : QDialog(parent)
@@ -18,6 +19,8 @@ GravitySetterDialog::GravitySetterDialog(QWidget *parent)
         ui->presetComboBox->setCurrentIndex(0);
     }
 
+    ui->altitudeTextBox->setPlainText("0");
+    ui->gravityTextBox->setPlainText("9.80665");
 }
 
 GravitySetterDialog::~GravitySetterDialog()
