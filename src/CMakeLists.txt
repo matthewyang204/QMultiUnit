@@ -69,6 +69,7 @@ set(QMULTIUNIT_SOURCES
     sigfig/SigFig.cpp sigfig/SigFig.h
     debugSSL.h debugSSL.cpp
     images/qmultiunit.icns
+    gravitysetterdialog.h gravitysetterdialog.cpp gravitysetterdialog.ui
 )
 
 if(USE_QT5)
