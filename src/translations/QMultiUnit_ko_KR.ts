@@ -5,7 +5,7 @@
     <name>GravitySetterDialog</name>
     <message>
         <location filename="../gravitysetterdialog.ui" line="26"/>
-        <source>Dialog</source>
+        <source>Gravity Setter For QMultiUnit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
