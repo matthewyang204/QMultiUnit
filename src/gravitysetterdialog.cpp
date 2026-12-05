@@ -1,5 +1,5 @@
 #include "gravitysetterdialog.h"
-#include "ui_GravitySetterDialog.h"
+#include "ui_gravitysetterdialog.h"
 #include "mainconv.h"
 
 #include <QCloseEvent>
