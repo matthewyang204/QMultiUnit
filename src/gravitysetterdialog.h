@@ -1,6 +1,8 @@
 #ifndef GRAVITYSETTERDIALOG_H
 #define GRAVITYSETTERDIALOG_H
 
+#include "mainconv.h"
+
 #include <QDialog>
 #include <QMap>
 #include <QList>
@@ -38,6 +40,9 @@ public:
 
 private:
     Ui::GravitySetterDialog *ui;
+
+    double gravity = StandardGravity;
+    double altitude = 0;
 
 protected:
     void closeEvent(QCloseEvent *event) override;
