@@ -119,16 +119,14 @@ bool GravitySetterDialog::getAcceptState(){
 
 void GravitySetterDialog::onButtonBoxAccepted()
 {
-    delete ui;
     accepted = true;
-    reject();
+    accept();
 }
 
 void GravitySetterDialog::onButtonBoxRejected()
 {
-    delete ui;
     accepted = false;
-    accept();
+    reject();
 }
 
 void GravitySetterDialog::SyncValues(){
