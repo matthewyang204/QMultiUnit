@@ -36,6 +36,12 @@ double getPresetValue(const QList<QPair<QString, double>> &presets, const QStrin
     return NAN;
 }
 
+void updateGravityOfWeight(const QMap<QString, double> &massdict, QMap<QString, double> &weightdict, const double gravityVal){
+    for (auto it = massdict.begin(); it != massdict.end(); ++it){
+        weightdict["Earth " + it.key()] = it.value() * gravityVal;
+    }
+}
+
 GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::GravitySetterDialog)
@@ -52,7 +58,7 @@ GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     QDate today = QDate::currentDate();
     if (
         (today.month() == 1 && today.day() == 21) ||  // Squirrels are just bad
-        (today.month() == 2 && today.day() == 2)  ||  // Groundhog Day
+        (today.month() == 2 && today.day() == 2)  ||  // Groundhog are just as bad
         (today.month() == 3 && today.day() == 3)  ||  // World Wildlife Day
         (today.month() == 3 && today.day() == 14) ||  // Pi Day
         (today.month() == 4 && today.day() == 1)  ||  // April Fools' Day
@@ -61,10 +67,11 @@ GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
         (today.month() == 6 && today.day() == 6)  ||  // 6/6
         (today.month() == 6 && today.day() == 21) ||  // Summer Solstice
         (today.month() == 9 && today.day() == 4)  ||  // National Wildlife
+        (today.month() == 10 && today.day() == 31)||  // A day of evil for sure
         (today.month() == 12 && today.day() == 25)    // Christmas
         ) {
         Presets.append({"Squirrel", INFINITY});
-        qDebug() << "Squirrel!";
+        qDebug() << "EASTEREGG: Squirrel!";
     }
 
     ui->presetComboBox->clear();
