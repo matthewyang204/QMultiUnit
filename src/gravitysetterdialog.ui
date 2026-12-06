@@ -93,7 +93,7 @@
     <string>Set Gravity</string>
    </property>
   </widget>
-  <widget class="QPlainTextEdit" name="altitudeTextBox">
+  <widget class="QLineEdit" name="altitudeTextBox">
    <property name="geometry">
     <rect>
      <x>10</x>
@@ -103,7 +103,7 @@
     </rect>
    </property>
   </widget>
-  <widget class="QPlainTextEdit" name="gravityTextBox">
+  <widget class="QLineEdit" name="gravityTextBox">
    <property name="geometry">
     <rect>
      <x>10</x>
