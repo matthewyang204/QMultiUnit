@@ -20,7 +20,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="toolTip">
@@ -36,7 +35,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -49,7 +47,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -64,7 +61,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="text">
@@ -80,7 +76,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="accessibleName">
@@ -93,7 +88,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="text">
@@ -109,7 +103,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <item>
@@ -174,7 +167,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="text">
@@ -192,7 +184,6 @@
           <property name="font">
            <font>
             <family>Calibri</family>
-            <pointsize>16</pointsize>
            </font>
           </property>
          </widget>
@@ -202,7 +193,6 @@
           <property name="font">
            <font>
             <family>Calibri</family>
-            <pointsize>16</pointsize>
            </font>
           </property>
           <property name="text">
@@ -218,7 +208,6 @@
           <property name="font">
            <font>
             <family>Calibri</family>
-            <pointsize>16</pointsize>
            </font>
           </property>
          </widget>
@@ -232,7 +221,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -250,7 +238,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="text">
@@ -263,7 +250,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
        </widget>
@@ -273,7 +259,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <property name="text">
@@ -286,7 +271,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
        </widget>
@@ -296,7 +280,6 @@
         <property name="font">
          <font>
           <family>Calibri</family>
-          <pointsize>16</pointsize>
          </font>
         </property>
         <item>
@@ -353,7 +336,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -369,7 +351,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -385,7 +366,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -401,7 +381,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
         <bold>true</bold>
        </font>
       </property>
@@ -431,7 +410,6 @@
       <property name="font">
        <font>
         <family>Calibri</family>
-        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="readOnly">
