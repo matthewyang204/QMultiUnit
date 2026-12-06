@@ -41,12 +41,14 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gravitysetterdialog.cpp" line="104"/>
+        <location filename="../gravitysetterdialog.cpp" line="136"/>
+        <location filename="../gravitysetterdialog.cpp" line="148"/>
         <source>Invalid Input</source>
         <translation type="unfinished">輸入無效</translation>
     </message>
     <message>
-        <location filename="../gravitysetterdialog.cpp" line="104"/>
+        <location filename="../gravitysetterdialog.cpp" line="136"/>
+        <location filename="../gravitysetterdialog.cpp" line="148"/>
         <source>Please enter a valid number.</source>
         <translation type="unfinished">請輸入有效的數字。</translation>
     </message>
