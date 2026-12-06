@@ -4,7 +4,7 @@
 #include <QCloseEvent>
 #include <QString>
 
-GravitySetterDialog::GravitySetterDialog(QWidget *parent)
+GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::GravitySetterDialog)
 {
@@ -12,6 +12,7 @@ GravitySetterDialog::GravitySetterDialog(QWidget *parent)
     connect(ui->buttonBox, &QDialogButtonBox::rejected, this, &GravitySetterDialog::onButtonBoxRejected);
     connect(ui->buttonBox, &QDialogButtonBox::accepted, this, &GravitySetterDialog::onButtonBoxAccepted);
     setWindowFlag(Qt::WindowCloseButtonHint, false); // Disable the close button
+    gravity = defaultGravity;
 
     ui->presetComboBox->clear();
     for (const auto &preset : Presets) {

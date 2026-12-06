@@ -18,7 +18,7 @@ class GravitySetterDialog : public QDialog
     Q_OBJECT
 
 public:
-    explicit GravitySetterDialog(QWidget *parent = nullptr);
+    explicit GravitySetterDialog(double defaultGravity = StandardGravity, QWidget *parent = nullptr);
     ~GravitySetterDialog();
 
     QList<QPair<QString, double>> Presets = {
