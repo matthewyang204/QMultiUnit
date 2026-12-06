@@ -25,6 +25,17 @@ double EarthAltitude2Gravity(double altitude){
     return gravity;
 }
 
+double getPresetValue(const QList<QPair<QString, double>> &presets, const QString &name)
+{
+    for (const auto &preset : presets) {
+        if (preset.first == name) {
+            return preset.second;
+        }
+    }
+
+    return NAN;
+}
+
 GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::GravitySetterDialog)
@@ -34,6 +45,24 @@ GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     connect(ui->buttonBox, &QDialogButtonBox::accepted, this, &GravitySetterDialog::onButtonBoxAccepted);
     setWindowFlag(Qt::WindowCloseButtonHint, false); // Disable the close button
     gravity = defaultGravity;
+
+    QDate today = QDate::currentDate();
+    if (
+        (today.month() == 1 && today.day() == 21) ||  // Squirrels are just bad
+        (today.month() == 2 && today.day() == 2)  ||  // Groundhog Day
+        (today.month() == 3 && today.day() == 3)  ||  // World Wildlife Day
+        (today.month() == 3 && today.day() == 14) ||  // Pi Day
+        (today.month() == 4 && today.day() == 1)  ||  // April Fools' Day
+        (today.month() == 4 && today.day() == 22) ||  // Earth Day
+        (today.month() == 4 && today.day() == 23) ||  // St. George's Day
+        (today.month() == 6 && today.day() == 6)  ||  // 6/6
+        (today.month() == 6 && today.day() == 21) ||  // Summer Solstice
+        (today.month() == 9 && today.day() == 4)  ||  // National Wildlife
+        (today.month() == 12 && today.day() == 25)    // Christmas
+        ) {
+        Presets.append({"Squirrel", INFINITY});
+        qDebug() << "Squirrel!";
+    }
 
     ui->presetComboBox->clear();
     for (const auto &preset : Presets) {

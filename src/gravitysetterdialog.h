@@ -64,5 +64,6 @@ private slots:
 };
 
 double EarthAltitude2Gravity(double altitude);
+double getPresetValue(const QList<QPair<QString, double>> &presets, const QString &name);
 
 #endif // GRAVITYSETTERDIALOG_H
