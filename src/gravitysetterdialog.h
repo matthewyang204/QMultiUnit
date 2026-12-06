@@ -49,6 +49,7 @@ private:
     double altitude = 0;
     bool accepted = false;
 
+    void SyncValues();
 protected:
     void closeEvent(QCloseEvent *event) override;
     void keyPressEvent(QKeyEvent *event) override;
