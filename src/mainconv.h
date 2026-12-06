@@ -9,6 +9,7 @@
 #define STANDARD_GRAVITY 9.80665
 #endif
 constexpr double StandardGravity = STANDARD_GRAVITY;
+extern double UsedGravity;
 
 class ConversionDicts {
 public:

@@ -2,6 +2,8 @@
 
 #include <stdexcept>
 
+double UsedGravity = StandardGravity;
+
 ConversionDicts::ConversionDicts() {
     for (auto it = MassRatios.begin(); it != MassRatios.end(); ++it){
         WeightRatios["Earth " + it.key()] = it.value() * StandardGravity;
