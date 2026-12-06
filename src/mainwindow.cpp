@@ -5,6 +5,7 @@
 #include "additionalconv.h"
 #include "currencyapi.h"
 #include "debugSSL.h"
+#include "gravitysetterdialog.h"
 
 #include <QMessageBox>
 #include <QDebug>
@@ -358,6 +359,18 @@ void MainWindow::ConvertWrapper() {
     ui->ResultBox->setText(resultString);
 }
 
+void MainWindow::ChangeGravity() {
+    GravitySetterDialog dialog;
+    dialog.exec();
+
+    if (!dialog.getAcceptState()){
+        return;
+    }
+
+    UsedGravity = dialog.getGravity();
+    updateGravityOfWeight(mainconversiondicts.MassRatios, mainconversiondicts.WeightRatios, UsedGravity);
+}
+
 void MainWindow::on_ConvertButton_clicked()
 {
     ConvertWrapper();
@@ -438,5 +451,11 @@ bool MainWindow::on_RefreshCurrencyDataButton_clicked()
 void MainWindow::on_sciCheckBox_stateChanged(int arg1)
 {
     updateRoundingControls();
+}
+
+
+void MainWindow::on_actionConfigure_custom_gravity_triggered()
+{
+    ChangeGravity();
 }
 
