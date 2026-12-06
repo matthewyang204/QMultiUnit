@@ -32,3 +32,11 @@ void GravitySetterDialog::closeEvent(QCloseEvent *event)
 {
     event->ignore();
 }
+
+double GravitySetterDialog::getGravity(){
+    return gravity;
+}
+
+double GravitySetterDialog::getAltitude(){
+    return altitude;
+}

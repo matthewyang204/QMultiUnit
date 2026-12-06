@@ -38,6 +38,9 @@ public:
         {"The Sun", 274.21}
     };
 
+    double getGravity();
+    double getAltitude();
+
 private:
     Ui::GravitySetterDialog *ui;
 
