@@ -50,6 +50,10 @@ private:
     bool accepted = false;
 
     void SyncValues();
+    void SetGravity();
+    void SetGravityByAltitude();
+    void SetGravityByPreset();
+
 protected:
     void closeEvent(QCloseEvent *event) override;
     void keyPressEvent(QKeyEvent *event) override;
