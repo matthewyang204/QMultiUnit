@@ -40,15 +40,20 @@ public:
 
     double getGravity();
     double getAltitude();
+    bool getAcceptState();
 
 private:
     Ui::GravitySetterDialog *ui;
 
     double gravity = StandardGravity;
     double altitude = 0;
+    bool accepted = false;
 
 protected:
     void closeEvent(QCloseEvent *event) override;
+private slots:
+    void onButtonBoxAccepted();
+    void onButtonBoxRejected();
 };
 
 #endif // GRAVITYSETTERDIALOG_H

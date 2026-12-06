@@ -9,6 +9,8 @@ GravitySetterDialog::GravitySetterDialog(QWidget *parent)
     , ui(new Ui::GravitySetterDialog)
 {
     ui->setupUi(this);
+    connect(ui->buttonBox, &QDialogButtonBox::rejected, this, &GravitySetterDialog::onButtonBoxRejected);
+    connect(ui->buttonBox, &QDialogButtonBox::accepted, this, &GravitySetterDialog::onButtonBoxAccepted);
     setWindowFlag(Qt::WindowCloseButtonHint, false); // Disable the close button
 
     ui->presetComboBox->clear();
@@ -40,3 +42,22 @@ double GravitySetterDialog::getGravity(){
 double GravitySetterDialog::getAltitude(){
     return altitude;
 }
+
+bool GravitySetterDialog::getAcceptState(){
+    return accepted;
+}
+
+void GravitySetterDialog::onButtonBoxAccepted()
+{
+    delete ui;
+    accepted = true;
+    reject();
+}
+
+void GravitySetterDialog::onButtonBoxRejected()
+{
+    delete ui;
+    accepted = false;
+    accept();
+}
+
