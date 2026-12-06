@@ -41,6 +41,9 @@ GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     , ui(new Ui::GravitySetterDialog)
 {
     ui->setupUi(this);
+    connect(ui->usePresetButton, &QPushButton::clicked, this, &GravitySetterDialog::onUsePresetButtonClicked);
+    connect(ui->altitudeButton, &QPushButton::clicked, this, &GravitySetterDialog::onAltitudeButtonClicked);
+    connect(ui->gravityButton, &QPushButton::clicked, this, &GravitySetterDialog::onGravityButtonClicked);
     connect(ui->buttonBox, &QDialogButtonBox::rejected, this, &GravitySetterDialog::onButtonBoxRejected);
     connect(ui->buttonBox, &QDialogButtonBox::accepted, this, &GravitySetterDialog::onButtonBoxAccepted);
     setWindowFlag(Qt::WindowCloseButtonHint, false); // Disable the close button
@@ -128,8 +131,49 @@ void GravitySetterDialog::SyncValues(){
 
 void GravitySetterDialog::SetGravity(){
     bool ok;
-    double userInputStr = ui->gravityTextBox->text().toDouble(&ok);
+    double userInput = ui->gravityTextBox->text().toDouble(&ok);
     if (!ok){
         QMessageBox::warning(this, tr("Invalid Input"), tr("Please enter a valid number."));
+        return;
     }
+
+    gravity = userInput;
+    SyncValues();
 }
+
+void GravitySetterDialog::SetGravityByAltitude(){
+    bool ok;
+    double userInput = ui->altitudeTextBox->text().toDouble(&ok);
+    if (!ok){
+        QMessageBox::warning(this, tr("Invalid Input"), tr("Please enter a valid number."));
+        return;
+    }
+
+    altitude = userInput;
+    gravity = EarthAltitude2Gravity(altitude);
+    SyncValues();
+}
+
+void GravitySetterDialog::SetGravityByPreset(){
+    QString userInput = ui->presetComboBox->currentText();
+    gravity = getPresetValue(Presets, userInput);
+    SyncValues();
+}
+
+void GravitySetterDialog::onGravityButtonClicked()
+{
+    SetGravity();
+}
+
+
+void GravitySetterDialog::onAltitudeButtonClicked()
+{
+    SetGravityByAltitude();
+}
+
+
+void GravitySetterDialog::onUsePresetButtonClicked()
+{
+    SetGravityByPreset();
+}
+

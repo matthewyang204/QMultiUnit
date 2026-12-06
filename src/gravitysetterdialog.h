@@ -61,6 +61,9 @@ protected:
 private slots:
     void onButtonBoxAccepted();
     void onButtonBoxRejected();
+    void onGravityButtonClicked();
+    void onAltitudeButtonClicked();
+    void onUsePresetButtonClicked();
 };
 
 double EarthAltitude2Gravity(double altitude);
