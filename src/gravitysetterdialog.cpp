@@ -5,6 +5,7 @@
 #include <QString>
 #include <QDebug>
 #include <QDate>
+#include <QMessageBox>
 #include <QKeyEvent>
 
 double EarthAltitude2Gravity(double altitude){
@@ -94,4 +95,12 @@ void GravitySetterDialog::onButtonBoxRejected()
 void GravitySetterDialog::SyncValues(){
     ui->altitudeTextBox->setText(QString::number(altitude));
     ui->gravityTextBox->setText(QString::number(gravity));
+}
+
+void GravitySetterDialog::SetGravity(){
+    bool ok;
+    double userInputStr = ui->gravityTextBox->text().toDouble(&ok);
+    if (!ok){
+        QMessageBox::warning(this, tr("Invalid Input"), tr("Please enter a valid number."));
+    }
 }
