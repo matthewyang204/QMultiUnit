@@ -56,4 +56,6 @@ private slots:
     void onButtonBoxRejected();
 };
 
+double EarthAltitude2Gravity(double altitude);
+
 #endif // GRAVITYSETTERDIALOG_H
