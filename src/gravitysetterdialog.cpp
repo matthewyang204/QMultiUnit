@@ -5,6 +5,7 @@
 #include <QString>
 #include <QDebug>
 #include <QDate>
+#include <QKeyEvent>
 
 double EarthAltitude2Gravity(double altitude){
     const double G = 0.000000000066743;
@@ -51,6 +52,17 @@ GravitySetterDialog::~GravitySetterDialog()
 void GravitySetterDialog::closeEvent(QCloseEvent *event)
 {
     event->ignore();
+}
+
+void GravitySetterDialog::keyPressEvent(QKeyEvent *event)
+{
+    if (event->key() == Qt::Key_Return ||
+        event->key() == Qt::Key_Enter) {
+        event->ignore();
+        return;
+    }
+
+    QDialog::keyPressEvent(event);
 }
 
 double GravitySetterDialog::getGravity(){
