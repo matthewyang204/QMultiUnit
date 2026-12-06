@@ -40,9 +40,7 @@ GravitySetterDialog::GravitySetterDialog(double defaultGravity, QWidget *parent)
     if (ui->presetComboBox->count() > 0) {
         ui->presetComboBox->setCurrentIndex(0);
     }
-
-    ui->altitudeTextBox->setPlainText(QString::number(altitude));
-    ui->gravityTextBox->setPlainText(QString::number(gravity));
+    SyncValues();
 }
 
 GravitySetterDialog::~GravitySetterDialog()
@@ -81,3 +79,7 @@ void GravitySetterDialog::onButtonBoxRejected()
     accept();
 }
 
+void GravitySetterDialog::SyncValues(){
+    ui->altitudeTextBox->setText(QString::number(altitude));
+    ui->gravityTextBox->setText(QString::number(gravity));
+}
