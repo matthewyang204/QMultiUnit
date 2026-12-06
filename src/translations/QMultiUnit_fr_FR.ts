@@ -40,6 +40,16 @@
         <source>Some gravity presets:</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../gravitysetterdialog.cpp" line="104"/>
+        <source>Invalid Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gravitysetterdialog.cpp" line="104"/>
+        <source>Please enter a valid number.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
