@@ -7,6 +7,9 @@
 #include <QDebug>
 #include <QEventLoop>
 #include <stdexcept>
+#include <QFileDialog>
+#include <QFile>
+#include <QMessageBox>
 
 CurrencyAPI::CurrencyAPI() {}
 
@@ -95,4 +98,66 @@ QMap<QString, double> CurrencyAPI::ParseRates(const QString& json){
 QMap<QString, double> CurrencyAPI::RefreshRates(){
     QString json = DownloadCurrencyData();
     return ParseRates(json);
+}
+
+void CurrencyJSONHandler::SaveToJSON(const QString &contents)
+{
+    QString fileName = QFileDialog::getSaveFileName(
+        nullptr,
+        "Save Currency Rates",
+        "rates.json",
+        "JSON Files (*.json);;All Files (*.*)"
+        );
+
+    if (!fileName.isEmpty())
+    {
+        QFile file(fileName);
+
+        if (file.open(QIODevice::WriteOnly | QIODevice::Text))
+        {
+            file.write(contents.toUtf8());
+            file.close();
+        }
+        else
+        {
+            QMessageBox::warning(
+                nullptr,
+                "Save Error",
+                "Could not save the JSON file:\n" + file.errorString()
+                );
+        }
+    }
+}
+
+QString CurrencyJSONHandler::LoadFromJSON()
+{
+    QString fileName = QFileDialog::getOpenFileName(
+        nullptr,
+        "Load Currency Rates",
+        QString(),
+        "JSON Files (*.json);;All Files (*.*)"
+        );
+
+    if (!fileName.isEmpty())
+    {
+        QFile file(fileName);
+
+        if (file.open(QIODevice::ReadOnly | QIODevice::Text))
+        {
+            QString json = QString::fromUtf8(file.readAll());
+            file.close();
+
+            return json;
+        }
+        else
+        {
+            QMessageBox::warning(
+                nullptr,
+                "Load Error",
+                "Could not load the JSON file:\n" + file.errorString()
+                );
+        }
+    }
+
+    return QString();
 }

@@ -17,4 +17,11 @@ private:
     QNetworkAccessManager networkManager;
 };
 
+class CurrencyJSONHandler
+{
+public:
+    static void SaveToJSON(const QString &contents);
+    static QString LoadFromJSON();
+};
+
 #endif // CURRENCYAPI_H
