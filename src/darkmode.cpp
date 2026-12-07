@@ -41,8 +41,21 @@ void setTheme(bool isDark){
 
     if (isDark) {
         qApp->setPalette(createDarkPalette());
+        qApp->setStyleSheet(
+            "QToolTip {\n"
+            "    background-color: #1a1a1a;\n"
+            "    color: #ffffff;\n"
+            "    border: 0px;\n"
+            "}");
     } else {
         qApp->setPalette(qApp->style()->standardPalette());
+        qApp->setStyleSheet(
+            "QToolTip {\n"
+            "    background-color: #f5f5f5;\n"
+            "    color: #202020;\n"
+            "    border: 1px solid #c0c0c0;\n"
+            "    padding: 4px;\n"
+            "}");
     }
 }
 
