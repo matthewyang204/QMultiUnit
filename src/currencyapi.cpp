@@ -35,7 +35,7 @@ QString CurrencyAPI::DownloadCurrencyData(){
         reply->deleteLater();
 
         throw std::runtime_error(
-            ("Currency API request failed: " + error).toStdString()
+            (QObject::tr("Currency API request failed: ") + error).toStdString()
             );
     }
 
@@ -59,14 +59,14 @@ QMap<QString, double> CurrencyAPI::ParseRates(const QString& json){
 
     if (parseError.error != QJsonParseError::NoError) {
         throw std::invalid_argument(
-            ("Invalid currency JSON: " +
+            (QObject::tr("Invalid currency JSON: ") +
              parseError.errorString()).toStdString()
             );
     }
 
     if (!document.isArray()) {
         throw std::invalid_argument(
-            "Currency API returned an unexpected JSON format."
+            QObject::tr("Currency API returned an unexpected JSON format.").toStdString()
             );
     }
 
@@ -104,9 +104,9 @@ void CurrencyJSONHandler::SaveToJSON(const QString &contents, QWidget *parent)
 {
     QString fileName = QFileDialog::getSaveFileName(
         parent,
-        "Save Currency Rates",
-        "rates.json",
-        "JSON Files (*.json);;All Files (*.*)"
+        QObject::tr("Save Currency Rates"),
+        QObject::tr("rates.json"),
+        QObject::tr("JSON Files (*.json);;All Files (*.*)")
         );
 
     if (!fileName.isEmpty())
@@ -122,8 +122,8 @@ void CurrencyJSONHandler::SaveToJSON(const QString &contents, QWidget *parent)
         {
             QMessageBox::warning(
                 nullptr,
-                "Save Error",
-                "Could not save the JSON file:\n" + file.errorString()
+                QObject::tr("Save Error"),
+                QObject::tr("Could not save the JSON file:") + "\n" + file.errorString()
                 );
         }
     }
@@ -133,9 +133,9 @@ QString CurrencyJSONHandler::LoadFromJSON()
 {
     QString fileName = QFileDialog::getOpenFileName(
         nullptr,
-        "Load Currency Rates",
+        QObject::tr("Load Currency Rates"),
         QString(),
-        "JSON Files (*.json);;All Files (*.*)"
+        QObject::tr("JSON Files (*.json);;All Files (*.*)")
         );
 
     if (!fileName.isEmpty())
@@ -153,8 +153,8 @@ QString CurrencyJSONHandler::LoadFromJSON()
         {
             QMessageBox::warning(
                 nullptr,
-                "Load Error",
-                "Could not load the JSON file:\n" + file.errorString()
+                QObject::tr("Load Error"),
+                QObject::tr("Could not load the JSON file:") + "\n" + file.errorString()
                 );
         }
     }
