@@ -186,3 +186,48 @@ bool CurrencyJSONHandler::SaveCurrencyRatios(const QMap<QString, double> &ratios
         return false;
     }
 }
+
+QMap<QString, double> CurrencyJSONHandler::ParseCurrencyRatios(const QString &json)
+{
+    QJsonParseError parseError;
+    QJsonDocument document = QJsonDocument::fromJson(
+        json.toUtf8(), &parseError
+        );
+
+    if (parseError.error != QJsonParseError::NoError)
+    {
+        throw std::invalid_argument(
+            (QObject::tr("Invalid currency JSON: ") + parseError.errorString()).toStdString()
+            );
+    }
+
+    if (!document.isObject())
+    {
+        throw std::invalid_argument(
+            QObject::tr("Currency JSON must contain an object.").toStdString()
+            );
+    }
+
+    QJsonObject object = document.object();
+    QMap<QString, double> ratios;
+
+    for (auto it = object.constBegin(); it != object.constEnd(); ++it)
+    {
+        if (!it.value().isDouble() ||
+            it.value().toDouble() <= 0.0)
+        {
+            throw std::invalid_argument(
+                (QObject::tr("Invalid ratio for currency: ") + it.key()).toStdString()
+                );
+        }
+
+        ratios.insert(it.key(), it.value().toDouble());
+    }
+
+    if (ratios.isEmpty())
+    {
+        throw std::invalid_argument(QObject::tr("Currency data is empty.").toStdString());
+    }
+
+    return ratios;
+}
