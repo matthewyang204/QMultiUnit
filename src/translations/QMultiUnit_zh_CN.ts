@@ -79,6 +79,9 @@
         <location filename="../mainwindow.ui" line="446"/>
         <location filename="../mainwindow.cpp" line="83"/>
         <location filename="../mainwindow.cpp" line="219"/>
+        <location filename="../mainwindow.cpp" line="465"/>
+        <location filename="../mainwindow.cpp" line="466"/>
+        <location filename="../mainwindow.cpp" line="500"/>
         <source>Currency</source>
         <translation>钱</translation>
     </message>
