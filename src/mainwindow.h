@@ -48,11 +48,14 @@ private slots:
 
     void on_actionConfigure_custom_gravity_triggered();
 
+    void on_actionSave_currency_data_triggered();
+
 private:
     Ui::MainWindow *ui;
     MainConverter PrimaryConverter;
 
     void ConvertWrapper();
     void ChangeGravity();
+    void SaveCurrencyDataToFile();
 };
 #endif // MAINWINDOW_H

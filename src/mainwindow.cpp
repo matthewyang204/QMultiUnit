@@ -459,3 +459,15 @@ void MainWindow::on_actionConfigure_custom_gravity_triggered()
     ChangeGravity();
 }
 
+void MainWindow::SaveCurrencyDataToFile(){
+    if (ui->UnitCategorySelector->currentText() != "Currency"){
+        ui->UnitCategorySelector->setCurrentText("Currency");
+    }
+    CurrencyJSONHandler::SaveCurrencyRatios(mainconversiondicts.CurrencyRatios, this);
+}
+
+void MainWindow::on_actionSave_currency_data_triggered()
+{
+    SaveCurrencyDataToFile();
+}
+

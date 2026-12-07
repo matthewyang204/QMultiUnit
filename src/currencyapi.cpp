@@ -100,10 +100,10 @@ QMap<QString, double> CurrencyAPI::RefreshRates(){
     return ParseRates(json);
 }
 
-void CurrencyJSONHandler::SaveToJSON(const QString &contents)
+void CurrencyJSONHandler::SaveToJSON(const QString &contents, QWidget *parent)
 {
     QString fileName = QFileDialog::getSaveFileName(
-        nullptr,
+        parent,
         "Save Currency Rates",
         "rates.json",
         "JSON Files (*.json);;All Files (*.*)"
@@ -160,4 +160,29 @@ QString CurrencyJSONHandler::LoadFromJSON()
     }
 
     return QString();
+}
+
+bool CurrencyJSONHandler::SaveCurrencyRatios(const QMap<QString, double> &ratios, QWidget *parent)
+{
+    try
+    {
+        QJsonObject jsonObject;
+
+        for (auto it = ratios.constBegin(); it != ratios.constEnd(); ++it)
+        {
+            jsonObject.insert(it.key(), it.value());
+        }
+
+        QJsonDocument document(jsonObject);
+        QString json = document.toJson(QJsonDocument::Indented);
+
+        SaveToJSON(json, parent);
+
+        return true;
+    }
+    catch (const std::exception &ex)
+    {
+        qDebug() << "Error saving currency ratios:" << ex.what();
+        return false;
+    }
 }

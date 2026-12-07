@@ -20,8 +20,9 @@ private:
 class CurrencyJSONHandler
 {
 public:
-    static void SaveToJSON(const QString &contents);
+    static void SaveToJSON(const QString &contents, QWidget *parent = nullptr);
     static QString LoadFromJSON();
+    static bool SaveCurrencyRatios(const QMap<QString, double> &ratios, QWidget *parent = nullptr);
 };
 
 #endif // CURRENCYAPI_H
