@@ -362,7 +362,7 @@ void MainWindow::ConvertWrapper() {
 }
 
 void MainWindow::ChangeGravity() {
-    GravitySetterDialog dialog;
+    GravitySetterDialog dialog(UsedGravity);
     dialog.exec();
 
     if (!dialog.getAcceptState()){
