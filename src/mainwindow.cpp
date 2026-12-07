@@ -35,7 +35,7 @@ MainWindow::MainWindow(QWidget *parent)
             this,
             QString(),
             tr(
-                "<h3>QMultiUnit v1.0.0</h3>"
+                "<h3>QMultiUnit v1.1.0</h3>"
                 "<p>Copyright © 2024-2026 Matthew Yang (杨佳明)</p>"
                 "<p><a href=\"https://github.com/matthewyang204/QMultiUnit\">"
                 "QMultiUnit Home Page</a></p>"
