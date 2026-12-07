@@ -366,4 +366,63 @@
 %1</translation>
     </message>
 </context>
+<context>
+    <name>QObject</name>
+    <message>
+        <location filename="../currencyapi.cpp" line="38"/>
+        <source>Currency API request failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="62"/>
+        <source>Invalid currency JSON: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="69"/>
+        <source>Currency API returned an unexpected JSON format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="107"/>
+        <source>Save Currency Rates</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="108"/>
+        <source>rates.json</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="109"/>
+        <location filename="../currencyapi.cpp" line="138"/>
+        <source>JSON Files (*.json);;All Files (*.*)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="125"/>
+        <source>Save Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="126"/>
+        <source>Could not save the JSON file:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="136"/>
+        <source>Load Currency Rates</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="156"/>
+        <source>Load Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../currencyapi.cpp" line="157"/>
+        <source>Could not load the JSON file:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
 </TS>
