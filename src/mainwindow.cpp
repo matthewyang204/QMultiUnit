@@ -10,6 +10,7 @@
 #include <QMessageBox>
 #include <QDebug>
 #include <limits>
+#include <QSignalBlocker>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -18,6 +19,7 @@ MainWindow::MainWindow(QWidget *parent)
     , PrimaryConverter(mainconversiondicts)
 {
     ui->setupUi(this);
+    CurrencyRatiosBackup = mainconversiondicts.CurrencyRatios;
 
 #if defined(Q_OS_IOS) || defined(Q_OS_ANDROID)
     ui->menubar->hide();
@@ -387,7 +389,7 @@ bool MainWindow::on_RefreshCurrencyDataButton_clicked()
     CurrencyAPI currencyapi;
     setCurrencyControlsEnabled(false);
     ui->ProgressBar1->setVisible(true);
-    QMap<QString, double> bakCRatios = mainconversiondicts.CurrencyRatios;
+    QMap<QString, double> bakCRatios = CurrencyRatiosBackup;
 
     try {mainconversiondicts.CurrencyRatios = currencyapi.RefreshRates();}
     catch (const std::exception& e) {
@@ -431,7 +433,7 @@ bool MainWindow::on_RefreshCurrencyDataButton_clicked()
     }
     ui->UnitSelectionBox->addItems(units);
     ui->Unit2SelectionBox->addItems(units);
-    bakCRatios = mainconversiondicts.CurrencyRatios;
+    CurrencyRatiosBackup = mainconversiondicts.CurrencyRatios;
 
     // Set default selections
     if (ui->UnitSelectionBox->count() > 0) {
@@ -466,8 +468,92 @@ void MainWindow::SaveCurrencyDataToFile(){
     CurrencyJSONHandler::SaveCurrencyRatios(mainconversiondicts.CurrencyRatios, this);
 }
 
+void MainWindow::LoadCurrencyDataFromFile()
+{
+    QString json = CurrencyJSONHandler::LoadFromJSON();
+
+    if (json.isEmpty())
+        return;
+
+    QMap<QString, double> loadedRatios;
+
+    try
+    {
+        loadedRatios = CurrencyJSONHandler::ParseCurrencyRatios(json);
+    }
+    catch (const std::exception &ex)
+    {
+        QMessageBox::warning(
+            this,
+            tr("Currency Data Error"),
+            tr("Failed to load currency data from file. "
+               "Please make sure the file exists and is in the correct format.\n\n%1")
+                .arg(ex.what())
+            );
+        return;
+    }
+
+    mainconversiondicts.CurrencyRatios = loadedRatios;
+
+    {
+        QSignalBlocker blocker(ui->UnitCategorySelector);
+        ui->UnitCategorySelector->setCurrentText("Currency");
+        setCurrencyControlsVisible(true);
+        setCurrencyControlsEnabled(true);
+    }
+
+    ui->UnitSelectionBox->clear();
+    ui->Unit2SelectionBox->clear();
+
+    QStringList units;
+
+    if (loadedRatios.contains("CNY")) units.append("CNY");
+    if (loadedRatios.contains("USD")) units.append("USD");
+    if (loadedRatios.contains("EUR")) units.append("EUR");
+
+    for (auto it = loadedRatios.constBegin();
+         it != loadedRatios.constEnd(); ++it)
+    {
+        if (it.key() == "CNY" ||
+            it.key() == "USD" ||
+            it.key() == "EUR")
+            continue;
+
+        units.append(it.key());
+    }
+
+    ui->UnitSelectionBox->addItems(units);
+    ui->Unit2SelectionBox->addItems(units);
+
+    int cnyIndex = ui->UnitSelectionBox->findText("CNY");
+
+    if (cnyIndex >= 0)
+        ui->UnitSelectionBox->setCurrentIndex(cnyIndex);
+
+    if (ui->Unit2SelectionBox->count() > 1)
+        ui->Unit2SelectionBox->setCurrentIndex(1);
+
+    if (loadedRatios.size() < 2)
+    {
+        QMessageBox::warning(
+            this,
+            tr("Currency Data Warning"),
+            tr("The loaded currency data contains fewer than two entries. "
+               "It may be insufficient for conversion.")
+            );
+    }
+
+    CurrencyRatiosBackup = loadedRatios;
+}
+
 void MainWindow::on_actionSave_currency_data_triggered()
 {
     SaveCurrencyDataToFile();
+}
+
+
+void MainWindow::on_actionLoad_currency_data_triggered()
+{
+    LoadCurrencyDataFromFile();
 }
 

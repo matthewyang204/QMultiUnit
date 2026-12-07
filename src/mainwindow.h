@@ -50,12 +50,17 @@ private slots:
 
     void on_actionSave_currency_data_triggered();
 
+    void on_actionLoad_currency_data_triggered();
+
 private:
     Ui::MainWindow *ui;
     MainConverter PrimaryConverter;
 
+    QMap<QString, double> CurrencyRatiosBackup;
+
     void ConvertWrapper();
     void ChangeGravity();
     void SaveCurrencyDataToFile();
+    void LoadCurrencyDataFromFile();
 };
 #endif // MAINWINDOW_H
