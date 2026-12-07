@@ -462,8 +462,8 @@ void MainWindow::on_actionConfigure_custom_gravity_triggered()
 }
 
 void MainWindow::SaveCurrencyDataToFile(){
-    if (ui->UnitCategorySelector->currentText() != "Currency"){
-        ui->UnitCategorySelector->setCurrentText("Currency");
+    if (ui->UnitCategorySelector->currentText() != tr("Currency")){
+        ui->UnitCategorySelector->setCurrentText(tr("Currency"));
     }
     CurrencyJSONHandler::SaveCurrencyRatios(mainconversiondicts.CurrencyRatios, this);
 }
@@ -497,7 +497,7 @@ void MainWindow::LoadCurrencyDataFromFile()
 
     {
         QSignalBlocker blocker(ui->UnitCategorySelector);
-        ui->UnitCategorySelector->setCurrentText("Currency");
+        ui->UnitCategorySelector->setCurrentText(tr("Currency"));
         setCurrencyControlsVisible(true);
         setCurrencyControlsEnabled(true);
     }
