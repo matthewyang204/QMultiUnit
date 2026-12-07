@@ -420,6 +420,14 @@
    </layout>
   </widget>
   <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>484</width>
+     <height>21</height>
+    </rect>
+   </property>
    <widget class="QMenu" name="menuHelp">
     <property name="title">
      <string>Help</string>
@@ -433,6 +441,14 @@
     </property>
     <addaction name="actionConfigure_custom_gravity"/>
    </widget>
+   <widget class="QMenu" name="menuCurrency">
+    <property name="title">
+     <string>Currency</string>
+    </property>
+    <addaction name="actionLoad_currency_data"/>
+    <addaction name="actionSave_currency_data"/>
+   </widget>
+   <addaction name="menuCurrency"/>
    <addaction name="menuGravity"/>
    <addaction name="menuHelp"/>
   </widget>
@@ -461,6 +477,16 @@
   <action name="actionConfigure_custom_gravity">
    <property name="text">
     <string>Configure custom gravity...</string>
+   </property>
+  </action>
+  <action name="actionLoad_currency_data">
+   <property name="text">
+    <string>Load currency data from file...</string>
+   </property>
+  </action>
+  <action name="actionSave_currency_data">
+   <property name="text">
+    <string>Save currrency data to file...</string>
    </property>
   </action>
  </widget>
