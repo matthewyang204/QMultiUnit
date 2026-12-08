@@ -66,8 +66,12 @@ MainWindow::~MainWindow()
 
 void MainWindow::setupToolbar(){
     ui->toolBar->setMovable(false);
+    ui->toolBar2->setMovable(false);
     ui->toolBar->addAction(ui->actionAbout);
     ui->toolBar->addAction(ui->actionAbout_Qt);
+    ui->toolBar2->addAction(ui->actionConfigure_custom_gravity);
+    ui->toolBar2->addAction(ui->actionLoad_currency_data);
+    ui->toolBar2->addAction(ui->actionSave_currency_data);
 }
 
 void MainWindow::setProgressControlsVisible(bool visible)
