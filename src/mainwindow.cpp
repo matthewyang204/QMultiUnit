@@ -333,28 +333,28 @@ void MainWindow::ConvertWrapper() {
             areaWidthStr,
             userInputStr
         };
-        decimalPlaces = Rounder().GetLowestDecimalPlacesQStr(numbers);
-        result = Rounder().roundtoDecimalPlaces(result, decimalPlaces);
+        decimalPlaces = Rounder::GetLowestDecimalPlacesQStr(numbers);
+        result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
     } else if (shouldSF && category == tr("Air Flow")){
         std::vector<QString> numbers = {
             areaHeightStr,
             areaWidthStr,
             userInputStr
         };
-        significantFigures = SigFigs().GetSigFigsFromListQStr(numbers);
-        result = SigFigs().RoundToSigFigs(result, significantFigures);
+        significantFigures = SigFigs::GetSigFigsFromListQStr(numbers);
+        result = SigFigs::RoundToSigFigs(result, significantFigures);
     } else if (shouldSF && category == tr("Temperature")){
         significantFigures = SigFigs::GetSigFigsQStr(userInputStr);
         result = SigFigs::RoundToSigFigs(result, significantFigures);
     } else if (shouldRound && category == tr("Temperature")){
-        decimalPlaces = Rounder().GetDecimalPlacesQStr(userInputStr);
-        result = Rounder().roundtoDecimalPlaces(result, decimalPlaces);
+        decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
+        result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
     } else if (shouldRound){
-        decimalPlaces = Rounder().GetDecimalPlacesQStr(userInputStr);
-        result = Rounder().roundtoDecimalPlaces(result, decimalPlaces);
+        decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
+        result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
     } else if (shouldSF){
-        significantFigures = SigFigs().GetSigFigsQStr(userInputStr);
-        result = SigFigs().RoundToSigFigs(result, significantFigures);
+        significantFigures = SigFigs::GetSigFigsQStr(userInputStr);
+        result = SigFigs::RoundToSigFigs(result, significantFigures);
     }
 
     QString resultString;

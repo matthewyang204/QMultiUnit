@@ -8,13 +8,13 @@ class Rounder
 {
 public:
     Rounder();
-    int GetDecimalPlaces(double number);
-    int GetDecimalPlacesQStr(QString number);
-    double roundtoDecimalPlaces(double number, int decimalPlaces);
-    int RoundToNearestInteger(double number);
-    int GetHighestDecimalPlaces(std::vector<double> numbers);
-    int GetLowestDecimalPlaces(std::vector<double> numbers);
-    int GetLowestDecimalPlacesQStr(std::vector<QString> numbers);
+    static int GetDecimalPlaces(double number);
+    static int GetDecimalPlacesQStr(QString number);
+    static double roundtoDecimalPlaces(double number, int decimalPlaces);
+    static int RoundToNearestInteger(double number);
+    static int GetHighestDecimalPlaces(std::vector<double> numbers);
+    static int GetLowestDecimalPlaces(std::vector<double> numbers);
+    static int GetLowestDecimalPlacesQStr(std::vector<QString> numbers);
 };
 
 class SigFigs
