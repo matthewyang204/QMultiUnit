@@ -342,15 +342,22 @@ void MainWindow::ConvertWrapper() {
     }
 
     QString resultString;
+    char roundingType;
+    int roundingSize;
     if (ui->sciCheckBox->isChecked()) {
-        resultString = QString::number(result, 'e', 17);
+        roundingType = 'e';
+        roundingSize = 17;
     } else if (ui->CheckBox1->isChecked()) {
-        resultString = QString::number(result, 'g', 17);
+        roundingType = 'g';
+        roundingSize = 17;
     } else if (shouldSF) {
-        resultString = QString::number(result, 'g', significantFigures);
+        roundingType = 'g';
+        roundingSize = significantFigures;
     } else {
-        resultString = QString::number(result, 'f', decimalPlaces);
+        roundingType = 'f';
+        roundingSize = decimalPlaces;
     }
+    resultString = QString::number(result, roundingType, roundingSize);
     ui->ResultBox->setText(resultString);
 }
 
