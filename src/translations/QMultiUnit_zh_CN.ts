@@ -70,7 +70,7 @@
         <location filename="../mainwindow.cpp" line="210"/>
         <location filename="../mainwindow.cpp" line="298"/>
         <location filename="../mainwindow.cpp" line="331"/>
-        <location filename="../mainwindow.cpp" line="336"/>
+        <location filename="../mainwindow.cpp" line="337"/>
         <source>Air Flow</source>
         <translation>气流</translation>
     </message>
@@ -79,9 +79,9 @@
         <location filename="../mainwindow.ui" line="438"/>
         <location filename="../mainwindow.cpp" line="92"/>
         <location filename="../mainwindow.cpp" line="228"/>
-        <location filename="../mainwindow.cpp" line="456"/>
-        <location filename="../mainwindow.cpp" line="457"/>
-        <location filename="../mainwindow.cpp" line="491"/>
+        <location filename="../mainwindow.cpp" line="458"/>
+        <location filename="../mainwindow.cpp" line="459"/>
+        <location filename="../mainwindow.cpp" line="493"/>
         <source>Currency</source>
         <translation>钱</translation>
     </message>
@@ -352,40 +352,40 @@
         <translation>面积为零；因此结果必然是无穷大或其他明显无意义的值。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="390"/>
-        <location filename="../mainwindow.cpp" line="400"/>
-        <location filename="../mainwindow.cpp" line="479"/>
+        <location filename="../mainwindow.cpp" line="392"/>
+        <location filename="../mainwindow.cpp" line="402"/>
+        <location filename="../mainwindow.cpp" line="481"/>
         <source>Currency Data Error</source>
         <translation>货币数据错误</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="391"/>
+        <location filename="../mainwindow.cpp" line="393"/>
         <source>Unable to update currency data; no previous data:
 %1</source>
         <translation>无法更新货币数据；没有历史数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="403"/>
         <source>Unable to update currency data; falling back to previously fetched data:
 %1</source>
         <translation>无法更新货币数据；将回退到之前获取的数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="480"/>
+        <location filename="../mainwindow.cpp" line="482"/>
         <source>Failed to load currency data from file. Please make sure the file exists and is in the correct format.
 
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="531"/>
+        <location filename="../mainwindow.cpp" line="533"/>
         <source>Currency Data Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="532"/>
+        <location filename="../mainwindow.cpp" line="534"/>
         <source>The loaded currency data contains fewer than two entries. It may be insufficient for conversion.</source>
         <translation type="unfinished"></translation>
     </message>
