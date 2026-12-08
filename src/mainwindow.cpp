@@ -328,14 +328,16 @@ void MainWindow::ConvertWrapper() {
     int decimalPlaces = 0;
     int significantFigures = 0;
     if (shouldRound) {
-        decimalPlaces = category == tr("Air Flow")
-            ? Rounder::GetLowestDecimalPlacesQStr({areaHeightStr, areaWidthStr, userInputStr})
-            : Rounder::GetDecimalPlacesQStr(userInputStr);
+        if (category == tr("Air Flow"))
+            decimalPlaces = Rounder::GetLowestDecimalPlacesQStr({areaHeightStr, areaWidthStr, userInputStr});
+        else
+            decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
         result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
     } else if (shouldSF) {
-        significantFigures = category == tr("Air Flow")
-            ? SigFigs::GetSigFigsFromListQStr({areaHeightStr, areaWidthStr, userInputStr})
-            : SigFigs::GetSigFigsQStr(userInputStr);
+        if (category == tr("Air Flow"))
+            significantFigures = SigFigs::GetSigFigsFromListQStr({areaHeightStr, areaWidthStr, userInputStr});
+        else
+            significantFigures = SigFigs::GetSigFigsQStr(userInputStr);
         result = SigFigs::RoundToSigFigs(result, significantFigures);
     }
 
