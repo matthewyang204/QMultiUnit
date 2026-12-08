@@ -19,6 +19,7 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
+    void hideMobileToolbars();
     void setProgressControlsVisible(bool visible);
     void setAirFlowControlsVisible(bool visible);
     void setCurrencyControlsVisible(bool visible);

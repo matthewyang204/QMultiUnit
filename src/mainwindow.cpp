@@ -25,7 +25,7 @@ MainWindow::MainWindow(QWidget *parent)
     ui->menubar->hide();
     setupToolbar();
 #else
-    ui->toolBar->hide();
+    hideMobileToolbars();
 #endif
 
     connect(ui->CheckBox1, &QCheckBox::toggled,
@@ -72,6 +72,11 @@ void MainWindow::setupToolbar(){
     ui->toolBar2->addAction(ui->actionConfigure_custom_gravity);
     ui->toolBar2->addAction(ui->actionLoad_currency_data);
     ui->toolBar2->addAction(ui->actionSave_currency_data);
+}
+
+void MainWindow::hideMobileToolbars(){
+    ui->toolBar->hide();
+    ui->toolBar2->hide();
 }
 
 void MainWindow::setProgressControlsVisible(bool visible)
