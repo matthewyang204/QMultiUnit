@@ -327,33 +327,15 @@ void MainWindow::ConvertWrapper() {
 
     int decimalPlaces = 0;
     int significantFigures = 0;
-    if (shouldRound && category == tr("Air Flow")){
-        std::vector<QString> numbers = {
-            areaHeightStr,
-            areaWidthStr,
-            userInputStr
-        };
-        decimalPlaces = Rounder::GetLowestDecimalPlacesQStr(numbers);
+    if (shouldRound) {
+        decimalPlaces = category == tr("Air Flow")
+            ? Rounder::GetLowestDecimalPlacesQStr({areaHeightStr, areaWidthStr, userInputStr})
+            : Rounder::GetDecimalPlacesQStr(userInputStr);
         result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
-    } else if (shouldSF && category == tr("Air Flow")){
-        std::vector<QString> numbers = {
-            areaHeightStr,
-            areaWidthStr,
-            userInputStr
-        };
-        significantFigures = SigFigs::GetSigFigsFromListQStr(numbers);
-        result = SigFigs::RoundToSigFigs(result, significantFigures);
-    } else if (shouldSF && category == tr("Temperature")){
-        significantFigures = SigFigs::GetSigFigsQStr(userInputStr);
-        result = SigFigs::RoundToSigFigs(result, significantFigures);
-    } else if (shouldRound && category == tr("Temperature")){
-        decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
-        result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
-    } else if (shouldRound){
-        decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
-        result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
-    } else if (shouldSF){
-        significantFigures = SigFigs::GetSigFigsQStr(userInputStr);
+    } else if (shouldSF) {
+        significantFigures = category == tr("Air Flow")
+            ? SigFigs::GetSigFigsFromListQStr({areaHeightStr, areaWidthStr, userInputStr})
+            : SigFigs::GetSigFigsQStr(userInputStr);
         result = SigFigs::RoundToSigFigs(result, significantFigures);
     }
 
