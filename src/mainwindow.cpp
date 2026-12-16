@@ -305,7 +305,7 @@ void MainWindow::ConvertWrapper() {
             QMessageBox::warning(
                 this,
                 tr("Infinity Warning"),
-                tr("Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.")
+                tr("Your area is zero or negative; therefore your result is definitely infinity or some other certainly meaningless value.")
                 );
             result = std::numeric_limits<double>::infinity();
         } else {
