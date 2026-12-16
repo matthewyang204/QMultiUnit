@@ -166,11 +166,8 @@ void MainWindow::on_UnitCategorySelector_currentIndexChanged(int index)
     QStringList units;
 
     if (category == tr("Temperature")) {
-        units = QStringList({
-            "C",
-            "F",
-            "K"
-        });
+        AdditionalConv additionalconverter(mainconversiondicts);
+        units = additionalconverter.TempUnits;
 
     } else if (category == tr("Speed")) {
         for (auto it = mainconversiondicts.SpeedRatios.begin(); it != mainconversiondicts.SpeedRatios.end(); ++it){
@@ -208,14 +205,8 @@ void MainWindow::on_UnitCategorySelector_currentIndexChanged(int index)
         }
 
     } else if (category == tr("Air Flow")) {
-        units = QStringList({
-            "CFM",
-            "LFM",
-            "MPH",
-            "km/h",
-            "ft/s",
-            "m/s"
-        });
+        AdditionalConv additionalconverter(mainconversiondicts);
+        units = additionalconverter.AFUnits;
 
         // Make the area input stuff visible
         setAirFlowControlsVisible(true);
