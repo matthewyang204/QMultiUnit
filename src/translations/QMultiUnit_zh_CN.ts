@@ -67,10 +67,10 @@
     <message>
         <location filename="../mainwindow.ui" line="224"/>
         <location filename="../mainwindow.cpp" line="91"/>
-        <location filename="../mainwindow.cpp" line="210"/>
-        <location filename="../mainwindow.cpp" line="298"/>
-        <location filename="../mainwindow.cpp" line="331"/>
-        <location filename="../mainwindow.cpp" line="337"/>
+        <location filename="../mainwindow.cpp" line="207"/>
+        <location filename="../mainwindow.cpp" line="289"/>
+        <location filename="../mainwindow.cpp" line="322"/>
+        <location filename="../mainwindow.cpp" line="328"/>
         <source>Air Flow</source>
         <translation>气流</translation>
     </message>
@@ -78,29 +78,29 @@
         <location filename="../mainwindow.ui" line="234"/>
         <location filename="../mainwindow.ui" line="438"/>
         <location filename="../mainwindow.cpp" line="92"/>
-        <location filename="../mainwindow.cpp" line="228"/>
-        <location filename="../mainwindow.cpp" line="465"/>
-        <location filename="../mainwindow.cpp" line="466"/>
-        <location filename="../mainwindow.cpp" line="500"/>
+        <location filename="../mainwindow.cpp" line="219"/>
+        <location filename="../mainwindow.cpp" line="456"/>
+        <location filename="../mainwindow.cpp" line="457"/>
+        <location filename="../mainwindow.cpp" line="491"/>
         <source>Currency</source>
         <translation>钱</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="184"/>
         <location filename="../mainwindow.cpp" line="168"/>
-        <location filename="../mainwindow.cpp" line="295"/>
+        <location filename="../mainwindow.cpp" line="286"/>
         <source>Temperature</source>
         <translation>温度</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="209"/>
-        <location filename="../mainwindow.cpp" line="175"/>
+        <location filename="../mainwindow.cpp" line="172"/>
         <source>Speed</source>
         <translation>速度</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="189"/>
-        <location filename="../mainwindow.cpp" line="180"/>
+        <location filename="../mainwindow.cpp" line="177"/>
         <source>Length</source>
         <translation>长度</translation>
     </message>
@@ -146,37 +146,37 @@
     </message>
     <message>
         <location filename="../mainwindow.ui" line="194"/>
-        <location filename="../mainwindow.cpp" line="185"/>
+        <location filename="../mainwindow.cpp" line="182"/>
         <source>Area</source>
         <translation>面积</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="199"/>
-        <location filename="../mainwindow.cpp" line="190"/>
+        <location filename="../mainwindow.cpp" line="187"/>
         <source>Volume</source>
         <translation>体积</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="204"/>
-        <location filename="../mainwindow.cpp" line="195"/>
+        <location filename="../mainwindow.cpp" line="192"/>
         <source>Energy</source>
         <translation>能量</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="214"/>
-        <location filename="../mainwindow.cpp" line="200"/>
+        <location filename="../mainwindow.cpp" line="197"/>
         <source>Weight</source>
         <translation>重量</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="219"/>
-        <location filename="../mainwindow.cpp" line="205"/>
+        <location filename="../mainwindow.cpp" line="202"/>
         <source>Mass</source>
         <translation>质量</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="229"/>
-        <location filename="../mainwindow.cpp" line="223"/>
+        <location filename="../mainwindow.cpp" line="214"/>
         <source>Angle</source>
         <translation>角度</translation>
     </message>
@@ -316,76 +316,80 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="246"/>
+        <location filename="../mainwindow.cpp" line="237"/>
         <source>Invalid Category</source>
         <translation>类别无效</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="247"/>
+        <location filename="../mainwindow.cpp" line="238"/>
         <source>Please select a valid category.</source>
         <translation>请选择有效的类别。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="272"/>
-        <location filename="../mainwindow.cpp" line="309"/>
+        <location filename="../mainwindow.cpp" line="263"/>
+        <location filename="../mainwindow.cpp" line="300"/>
         <source>Invalid Input</source>
         <translation>输入无效</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="272"/>
+        <location filename="../mainwindow.cpp" line="263"/>
         <source>Please enter a valid number.</source>
         <translation>请输入有效的数字。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="310"/>
+        <location filename="../mainwindow.cpp" line="301"/>
         <source>Please enter valid area dimensions.</source>
         <translation>请输入有效的面积尺寸。</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="316"/>
+        <location filename="../mainwindow.cpp" line="307"/>
         <source>Infinity Warning</source>
         <translation>无穷大警告</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="317"/>
-        <source>Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.</source>
-        <translation>面积为零；因此结果必然是无穷大或其他明显无意义的值。</translation>
+        <location filename="../mainwindow.cpp" line="308"/>
+        <source>Your area is zero or negative; therefore your result is definitely infinity or some other certainly meaningless value.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="399"/>
-        <location filename="../mainwindow.cpp" line="409"/>
-        <location filename="../mainwindow.cpp" line="488"/>
+        <source>Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.</source>
+        <translation type="vanished">面积为零；因此结果必然是无穷大或其他明显无意义的值。</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="390"/>
+        <location filename="../mainwindow.cpp" line="400"/>
+        <location filename="../mainwindow.cpp" line="479"/>
         <source>Currency Data Error</source>
         <translation>货币数据错误</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="400"/>
+        <location filename="../mainwindow.cpp" line="391"/>
         <source>Unable to update currency data; no previous data:
 %1</source>
         <translation>无法更新货币数据；没有历史数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="410"/>
+        <location filename="../mainwindow.cpp" line="401"/>
         <source>Unable to update currency data; falling back to previously fetched data:
 %1</source>
         <translation>无法更新货币数据；将回退到之前获取的数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="489"/>
+        <location filename="../mainwindow.cpp" line="480"/>
         <source>Failed to load currency data from file. Please make sure the file exists and is in the correct format.
 
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="540"/>
+        <location filename="../mainwindow.cpp" line="531"/>
         <source>Currency Data Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="541"/>
+        <location filename="../mainwindow.cpp" line="532"/>
         <source>The loaded currency data contains fewer than two entries. It may be insufficient for conversion.</source>
         <translation type="unfinished"></translation>
     </message>
