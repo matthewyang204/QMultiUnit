@@ -37,13 +37,12 @@ double AdditionalConv::AFConvert(QString fromUnit, QString toUnit, double userIn
     double area;
 
     if (fromUnit == "CFM" || toUnit == "CFM") {
-        double width = areaWidth *
-                       primaryconversiondicts.LengthRatios.value(areaUnit) /
-                       primaryconversiondicts.LengthRatios.value("Feet");
-
-        double height = areaHeight *
-                        primaryconversiondicts.LengthRatios.value(areaUnit) /
-                        primaryconversiondicts.LengthRatios.value("Feet");
+        const auto areaUnitRatio = primaryconversiondicts.LengthRatios.constFind(areaUnit);
+        const auto feetRatio = primaryconversiondicts.LengthRatios.constFind("Feet");
+        if (areaUnitRatio == primaryconversiondicts.LengthRatios.cend() ||
+            feetRatio == primaryconversiondicts.LengthRatios.cend()) {
+            throw std::invalid_argument("Invalid area unit.");
+        }
 
         const double unitToFeet = areaUnitRatio.value() / feetRatio.value();
         area = areaWidth * areaHeight * unitToFeet * unitToFeet;
