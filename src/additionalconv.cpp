@@ -2,6 +2,7 @@
 #include "mainconv.h"
 
 #include <stdexcept>
+#include <QDebug>
 
 AdditionalConv::AdditionalConv(ConversionDicts& mainconversiondicts)
     : primaryconversiondicts(mainconversiondicts)
@@ -44,12 +45,11 @@ double AdditionalConv::AFConvert(QString fromUnit, QString toUnit, double userIn
                         primaryconversiondicts.LengthRatios.value(areaUnit) /
                         primaryconversiondicts.LengthRatios.value("Feet");
 
-        area = width * height;
+        const double unitToFeet = areaUnitRatio.value() / feetRatio.value();
+        area = areaWidth * areaHeight * unitToFeet * unitToFeet;
 
         if (area <= 0) {
-            throw std::invalid_argument(
-                "Your area is 0 or negative. This will give you meaningless results."
-                );
+            qDebug() << "W: Your area is 0 or negative. This will give you meaningless results.";
         }
     }
 

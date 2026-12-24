@@ -301,15 +301,22 @@ void MainWindow::ConvertWrapper() {
                 tr("Please enter valid area dimensions.")
                 );
             return;
-        } else if ((areaHeight <= 0 || areaWidth <= 0) && (fromUnit == "CFM" || toUnit == "CFM")) {
+        } else if ((areaHeight == 0 || areaWidth == 0) && (fromUnit == "CFM" || toUnit == "CFM")) {
             QMessageBox::warning(
                 this,
                 tr("Infinity Warning"),
-                tr("Your area is zero or negative; therefore your result is definitely infinity or some other certainly meaningless value.")
+                tr("Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.")
                 );
             result = std::numeric_limits<double>::infinity();
         } else {
             AdditionalConv additionalconverter(mainconversiondicts);
+            if ((areaHeight < 0 || areaWidth < 0)){
+                QMessageBox::warning(
+                    this,
+                    tr("Infinity Warning"),
+                    tr("Your area is negative; therefore your stupid result is meaningless despite having passed our sneaky calculation checks.")
+                    );
+            }
             result = additionalconverter.AFConvert(fromUnit, toUnit, userInput, areaUnit, areaWidth, areaHeight);
         }
     } else {
@@ -318,12 +325,17 @@ void MainWindow::ConvertWrapper() {
 
     int decimalPlaces = 0;
     int significantFigures = 0;
+    const double calculatedResult = result;
+    bool roundedToZero = false;
     if (shouldRound) {
         if (category == tr("Air Flow"))
             decimalPlaces = Rounder::GetLowestDecimalPlacesQStr({areaHeightStr, areaWidthStr, userInputStr});
         else
             decimalPlaces = Rounder::GetDecimalPlacesQStr(userInputStr);
         result = Rounder::roundtoDecimalPlaces(result, decimalPlaces);
+        roundedToZero = category == tr("Air Flow") &&
+                        calculatedResult != 0 &&
+                        result == 0;
     } else if (shouldSF) {
         if (category == tr("Air Flow"))
             significantFigures = SigFigs::GetSigFigsFromListQStr({areaHeightStr, areaWidthStr, userInputStr});
@@ -348,7 +360,9 @@ void MainWindow::ConvertWrapper() {
         roundingType = 'f';
         roundingSize = decimalPlaces;
     }
-    resultString = QString::number(result, roundingType, roundingSize);
+    resultString = roundedToZero
+                       ? QString::number(calculatedResult, 'g', 17)
+                       : QString::number(result, roundingType, roundingSize);
     ui->ResultBox->setText(resultString);
 }
 
