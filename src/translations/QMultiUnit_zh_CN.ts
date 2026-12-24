@@ -69,8 +69,9 @@
         <location filename="../mainwindow.cpp" line="91"/>
         <location filename="../mainwindow.cpp" line="207"/>
         <location filename="../mainwindow.cpp" line="289"/>
-        <location filename="../mainwindow.cpp" line="322"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="331"/>
+        <location filename="../mainwindow.cpp" line="336"/>
+        <location filename="../mainwindow.cpp" line="340"/>
         <source>Air Flow</source>
         <translation>气流</translation>
     </message>
@@ -79,9 +80,9 @@
         <location filename="../mainwindow.ui" line="438"/>
         <location filename="../mainwindow.cpp" line="92"/>
         <location filename="../mainwindow.cpp" line="219"/>
-        <location filename="../mainwindow.cpp" line="456"/>
-        <location filename="../mainwindow.cpp" line="457"/>
-        <location filename="../mainwindow.cpp" line="491"/>
+        <location filename="../mainwindow.cpp" line="470"/>
+        <location filename="../mainwindow.cpp" line="471"/>
+        <location filename="../mainwindow.cpp" line="505"/>
         <source>Currency</source>
         <translation>钱</translation>
     </message>
@@ -343,53 +344,55 @@
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="307"/>
+        <location filename="../mainwindow.cpp" line="316"/>
         <source>Infinity Warning</source>
         <translation>无穷大警告</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="308"/>
-        <source>Your area is zero or negative; therefore your result is definitely infinity or some other certainly meaningless value.</source>
+        <source>Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.</source>
+        <translation>面积为零；因此结果必然是无穷大或其他明显无意义的值。</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="317"/>
+        <source>Your area is negative; therefore your stupid result is meaningless despite having passed our sneaky calculation checks.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Your area is zero; therefore your result is definitely infinity or some other certainly meaningless value.</source>
-        <translation type="vanished">面积为零；因此结果必然是无穷大或其他明显无意义的值。</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="390"/>
-        <location filename="../mainwindow.cpp" line="400"/>
-        <location filename="../mainwindow.cpp" line="479"/>
+        <location filename="../mainwindow.cpp" line="404"/>
+        <location filename="../mainwindow.cpp" line="414"/>
+        <location filename="../mainwindow.cpp" line="493"/>
         <source>Currency Data Error</source>
         <translation>货币数据错误</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="391"/>
+        <location filename="../mainwindow.cpp" line="405"/>
         <source>Unable to update currency data; no previous data:
 %1</source>
         <translation>无法更新货币数据；没有历史数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="415"/>
         <source>Unable to update currency data; falling back to previously fetched data:
 %1</source>
         <translation>无法更新货币数据；将回退到之前获取的数据：
 %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="480"/>
+        <location filename="../mainwindow.cpp" line="494"/>
         <source>Failed to load currency data from file. Please make sure the file exists and is in the correct format.
 
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="531"/>
+        <location filename="../mainwindow.cpp" line="545"/>
         <source>Currency Data Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="532"/>
+        <location filename="../mainwindow.cpp" line="546"/>
         <source>The loaded currency data contains fewer than two entries. It may be insufficient for conversion.</source>
         <translation type="unfinished"></translation>
     </message>
