@@ -24,7 +24,6 @@
      <widget class="QLineEdit" name="ResultBox">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -37,7 +36,6 @@
      <widget class="QCheckBox" name="CheckBox1">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -53,7 +51,6 @@
      <widget class="QCheckBox" name="CheckBox2">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -66,7 +63,6 @@
      <widget class="QLabel" name="label_2">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
@@ -80,7 +76,6 @@
      <widget class="QLabel" name="Label5">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -94,6 +89,11 @@
     </item>
     <item row="11" column="0">
      <widget class="QProgressBar" name="ProgressBar1">
+      <property name="font">
+       <font>
+        <pointsize>12</pointsize>
+       </font>
+      </property>
       <property name="minimum">
        <number>0</number>
       </property>
@@ -112,7 +112,6 @@
      <widget class="QPushButton" name="ConvertButton">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -128,7 +127,6 @@
      <widget class="QLabel" name="Label3">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -146,7 +144,6 @@
        <widget class="QLabel" name="inputmessage">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -162,7 +159,6 @@
        <widget class="QLineEdit" name="Input">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -175,7 +171,6 @@
        <widget class="QLabel" name="Label1">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -191,7 +186,6 @@
        <widget class="QComboBox" name="UnitCategorySelector">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -256,7 +250,6 @@
        <widget class="QLabel" name="Label2">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -274,7 +267,6 @@
          <widget class="QComboBox" name="UnitSelectionBox">
           <property name="font">
            <font>
-            <family>Calibri</family>
             <pointsize>12</pointsize>
            </font>
           </property>
@@ -284,7 +276,6 @@
          <widget class="QLabel" name="Label4">
           <property name="font">
            <font>
-            <family>Calibri</family>
             <pointsize>12</pointsize>
            </font>
           </property>
@@ -300,7 +291,6 @@
          <widget class="QComboBox" name="Unit2SelectionBox">
           <property name="font">
            <font>
-            <family>Calibri</family>
             <pointsize>12</pointsize>
            </font>
           </property>
@@ -314,7 +304,6 @@
      <widget class="QCheckBox" name="sciCheckBox">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
@@ -329,7 +318,6 @@
        <widget class="QLabel" name="Label7">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -342,7 +330,6 @@
        <widget class="QLineEdit" name="AreaInputBox">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -352,7 +339,6 @@
        <widget class="QLabel" name="Label6">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -365,7 +351,6 @@
        <widget class="QLineEdit" name="Area2InputBox">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -375,7 +360,6 @@
        <widget class="QComboBox" name="AreaUnitSelector">
         <property name="font">
          <font>
-          <family>Calibri</family>
           <pointsize>12</pointsize>
          </font>
         </property>
@@ -432,7 +416,6 @@
      <widget class="QPushButton" name="RefreshCurrencyDataButton">
       <property name="font">
        <font>
-        <family>Calibri</family>
         <pointsize>12</pointsize>
        </font>
       </property>
