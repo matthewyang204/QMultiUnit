@@ -10,6 +10,12 @@
     <height>584</height>
    </rect>
   </property>
+  <property name="font">
+   <font>
+    <family>Calibri</family>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
   <property name="windowTitle">
    <string>QMultiUnit 1.1.0</string>
   </property>
@@ -20,6 +26,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="readOnly">
@@ -32,6 +39,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="toolTip">
@@ -47,6 +55,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
@@ -59,6 +68,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
         <bold>true</bold>
        </font>
       </property>
@@ -72,13 +82,14 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
        <string>Enter the area (only required for conversions with CFM):</string>
       </property>
       <property name="alignment">
-       <set>Qt::AlignCenter</set>
+       <set>Qt::AlignmentFlag::AlignCenter</set>
       </property>
      </widget>
     </item>
@@ -103,6 +114,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
@@ -118,13 +130,14 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
        <string>Result:</string>
       </property>
       <property name="alignment">
-       <set>Qt::AlignCenter</set>
+       <set>Qt::AlignmentFlag::AlignCenter</set>
       </property>
      </widget>
     </item>
@@ -135,13 +148,14 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="text">
          <string>Enter the value you want to convert:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignCenter</set>
+         <set>Qt::AlignmentFlag::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -150,6 +164,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="accessibleName">
@@ -162,13 +177,14 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="text">
          <string>Select the category of conversion you want to perform:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignCenter</set>
+         <set>Qt::AlignmentFlag::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -177,6 +193,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <item>
@@ -241,13 +258,14 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="text">
          <string>Select the conversion you want to perform:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignCenter</set>
+         <set>Qt::AlignmentFlag::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -258,6 +276,7 @@
           <property name="font">
            <font>
             <family>Calibri</family>
+            <pointsize>12</pointsize>
            </font>
           </property>
          </widget>
@@ -267,13 +286,14 @@
           <property name="font">
            <font>
             <family>Calibri</family>
+            <pointsize>12</pointsize>
            </font>
           </property>
           <property name="text">
            <string>To</string>
           </property>
           <property name="alignment">
-           <set>Qt::AlignCenter</set>
+           <set>Qt::AlignmentFlag::AlignCenter</set>
           </property>
          </widget>
         </item>
@@ -282,6 +302,7 @@
           <property name="font">
            <font>
             <family>Calibri</family>
+            <pointsize>12</pointsize>
            </font>
           </property>
          </widget>
@@ -295,6 +316,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
@@ -309,6 +331,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="text">
@@ -321,6 +344,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
        </widget>
@@ -330,6 +354,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <property name="text">
@@ -342,6 +367,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
        </widget>
@@ -351,6 +377,7 @@
         <property name="font">
          <font>
           <family>Calibri</family>
+          <pointsize>12</pointsize>
          </font>
         </property>
         <item>
@@ -407,6 +434,7 @@
       <property name="font">
        <font>
         <family>Calibri</family>
+        <pointsize>12</pointsize>
        </font>
       </property>
       <property name="text">
@@ -420,6 +448,14 @@
    </layout>
   </widget>
   <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>484</width>
+     <height>21</height>
+    </rect>
+   </property>
    <widget class="QMenu" name="menuHelp">
     <property name="title">
      <string>Help</string>
@@ -482,7 +518,7 @@
     <string>Configure custom gravity...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::NoRole</enum>
+    <enum>QAction::MenuRole::NoRole</enum>
    </property>
   </action>
   <action name="actionLoad_currency_data">
@@ -490,7 +526,7 @@
     <string>Load currency data from file...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::NoRole</enum>
+    <enum>QAction::MenuRole::NoRole</enum>
    </property>
   </action>
   <action name="actionSave_currency_data">
@@ -498,7 +534,7 @@
     <string>Save currrency data to file...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::NoRole</enum>
+    <enum>QAction::MenuRole::NoRole</enum>
    </property>
   </action>
  </widget>
