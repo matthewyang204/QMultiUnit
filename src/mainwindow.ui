@@ -12,7 +12,6 @@
   </property>
   <property name="font">
    <font>
-    <family>Calibri</family>
     <pointsize>12</pointsize>
    </font>
   </property>
@@ -89,7 +88,7 @@
        <string>Enter the area (only required for conversions with CFM):</string>
       </property>
       <property name="alignment">
-       <set>Qt::AlignmentFlag::AlignCenter</set>
+       <set>Qt::AlignCenter</set>
       </property>
      </widget>
     </item>
@@ -137,7 +136,7 @@
        <string>Result:</string>
       </property>
       <property name="alignment">
-       <set>Qt::AlignmentFlag::AlignCenter</set>
+       <set>Qt::AlignCenter</set>
       </property>
      </widget>
     </item>
@@ -155,7 +154,7 @@
          <string>Enter the value you want to convert:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignmentFlag::AlignCenter</set>
+         <set>Qt::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -184,7 +183,7 @@
          <string>Select the category of conversion you want to perform:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignmentFlag::AlignCenter</set>
+         <set>Qt::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -265,7 +264,7 @@
          <string>Select the conversion you want to perform:</string>
         </property>
         <property name="alignment">
-         <set>Qt::AlignmentFlag::AlignCenter</set>
+         <set>Qt::AlignCenter</set>
         </property>
        </widget>
       </item>
@@ -293,7 +292,7 @@
            <string>To</string>
           </property>
           <property name="alignment">
-           <set>Qt::AlignmentFlag::AlignCenter</set>
+           <set>Qt::AlignCenter</set>
           </property>
          </widget>
         </item>
@@ -448,14 +447,6 @@
    </layout>
   </widget>
   <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>484</width>
-     <height>21</height>
-    </rect>
-   </property>
    <widget class="QMenu" name="menuHelp">
     <property name="title">
      <string>Help</string>
@@ -518,7 +509,7 @@
     <string>Configure custom gravity...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::MenuRole::NoRole</enum>
+    <enum>QAction::NoRole</enum>
    </property>
   </action>
   <action name="actionLoad_currency_data">
@@ -526,7 +517,7 @@
     <string>Load currency data from file...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::MenuRole::NoRole</enum>
+    <enum>QAction::NoRole</enum>
    </property>
   </action>
   <action name="actionSave_currency_data">
@@ -534,7 +525,7 @@
     <string>Save currrency data to file...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::MenuRole::NoRole</enum>
+    <enum>QAction::NoRole</enum>
    </property>
   </action>
  </widget>
